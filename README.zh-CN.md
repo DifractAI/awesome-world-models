@@ -108,6 +108,7 @@ $$p(s_{t+1} \mid s_{\le t},\, a_{\le t})$$
 - **[VideoPoet](https://arxiv.org/abs/2312.14125)** `2023` · *Google* — 单一 decoder-only LLM 处理交错的图像/视频/音频 token。
 - **[Emu3](https://arxiv.org/abs/2409.18869)** `2024` · *BAAI* — 文本、图像、视频统一到一个词表里做纯 next-token 预测。
 - **[LWM](https://arxiv.org/abs/2402.08268)** `2024` · *UC Berkeley* — 百万 token 的视频+文本上下文，把长时世界记忆当作上下文长度问题解。
+- **[Ψ-0.6](https://arxiv.org/abs/2610.32177)** `2026` · *Stanford* — 图像、文本、深度、运动和相机位姿共享同一套自回归词表，模型可以组合视觉和语言推理步骤。[GitHub](https://github.com/neuroailab/psi-0.6)
 
 ### 1.3 紧凑隐状态世界模型
 
