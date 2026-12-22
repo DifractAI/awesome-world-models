@@ -108,6 +108,7 @@ Quantize frames into discrete tokens and run next-token prediction. Structurally
 - **[VideoPoet](https://arxiv.org/abs/2312.14125)** `2023` · *Google* — One decoder-only LLM over interleaved image/video/audio tokens.
 - **[Emu3](https://arxiv.org/abs/2409.18869)** `2024` · *BAAI* — Pure next-token prediction across text, image and video in a single vocabulary.
 - **[LWM](https://arxiv.org/abs/2402.08268)** `2024` · *UC Berkeley* — Million-token context over video and text; long-horizon world memory as a context-length problem.
+- **[Ψ-0.6](https://arxiv.org/abs/2610.32177)** `2026` · *Stanford* — One autoregressive vocabulary for images, text, depth, motion and camera pose lets the model compose visual and verbal reasoning steps. [GitHub](https://github.com/neuroailab/psi-0.6)
 
 ### 1.3 Compact Latent-State World Models
 
